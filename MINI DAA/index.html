@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sorting Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Sorting Algorithm Visualizer</h1>
+      <div class="controls">
+        <div class="control">
+          <label for="algorithm"><strong>Algorithm</strong></label>
+          <select id="algorithm" title="Choose algorithm">
+            <option>Selection Sort</option>
+            <option>Bubble Sort</option>
+            <option>Insertion Sort</option>
+            <option>Merge Sort</option>
+            <option>Quick Sort</option>
+            <option>Heap Sort</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label for="size"><strong>Size</strong></label>
+          <input id="size" type="range" min="8" max="120" value="40" />
+        </div>
+
+        <div class="control">
+          <label for="speed"><strong>Speed</strong></label>
+          <input id="speed" type="range" min="1" max="200" value="60" />
+        </div>
+
+        <div class="controls-grid">
+          <button id="randomBtn" class="primary">Randomize</button>
+          <button id="startBtn" style="background: linear-gradient(90deg, var(--accent), #06b6d4);">Start</button>
+          <button id="pauseBtn" style="background: linear-gradient(90deg, var(--accent), #06b6d4);">Pause</button>
+          <button id="stepBtn" style="background: linear-gradient(90deg, var(--accent), #06b6d4);">Step</button>
+          <button id="resetBtn" style="background: linear-gradient(90deg, var(--accent), #06b6d4);">Reset</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="canvasWrap">
+      <div class="bars" style="background: black" id="bars"></div>
+    </div>
+
+    <div class="legend">
+      <div class="chip" style="background:#06b6d4"><span class="dot" style="background:grey"></span> <strong>Default</strong></div>
+      <div class="chip" style="background:#06b6d4"><span class="dot" style="background:blue"></span> <strong>Comparing</strong></div>
+      <div class="chip" style="background:#06b6d4"><span class="dot" style="background:green"></span> <strong>Swapping / Writing</strong></div>
+      <div class="chip" style="background:#06b6d4"><span class="dot" style="background:red"></span> <strong>Sorted</strong></div>
+    </div>
+
+    <footer>
+      Tips: Use <strong>Step</strong> to advance a single operation, Pause to freeze, Reset to stop and restore the array.
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
